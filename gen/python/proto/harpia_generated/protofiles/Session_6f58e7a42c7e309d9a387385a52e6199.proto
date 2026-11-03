@@ -1,0 +1,18 @@
+syntax = "proto3";
+option java_multiple_files = true;
+option java_package = "com.harpia.generated";
+
+import "harpia_generated/protofiles/Actor_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "harpia_generated/protofiles/Character_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "harpia_generated/protofiles/Casting_6f58e7a42c7e309d9a387385a52e6199.proto";
+message Session {
+int32 HARPIA_ID = 1;
+string id = 2;
+string date = 3;
+repeated Actor actors = 4;
+repeated Character characters = 5;
+repeated Casting casting = 6;
+string HARPIA_STATUS = 7;
+string HARPIA_ERROR = 8;
+string HARPIA_ORIGINATOR = 9;
+}

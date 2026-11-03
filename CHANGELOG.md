@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **`human_model.harpia`**: `CharacterBody`, `BodyParameter`, `BodyAsset`. One individual of the human model, a film root's `characters/<id>.json`. New messages only; nothing existing changes meaning. Not tagged yet: waiting for Rafael's review.
+
 ## v0.8.0 — 2026-11-01
 
 The film's workflow database (`workflow-records` initiative), for `mocap-preprod` preprod-link and `mocap-writer` workflow-link.

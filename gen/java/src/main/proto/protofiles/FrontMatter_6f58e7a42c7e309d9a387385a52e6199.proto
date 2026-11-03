@@ -1,0 +1,18 @@
+syntax = "proto3";
+option java_multiple_files = true;
+option java_package = "com.harpia.generated";
+
+import "protofiles/TitlePage_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "protofiles/Overview_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "protofiles/Pitch_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "protofiles/Argument_6f58e7a42c7e309d9a387385a52e6199.proto";
+message FrontMatter {
+int32 HARPIA_ID = 1;
+TitlePage title = 2;
+Overview overview = 3;
+Pitch pitch = 4;
+Argument argument = 5;
+string HARPIA_STATUS = 6;
+string HARPIA_ERROR = 7;
+string HARPIA_ORIGINATOR = 8;
+}

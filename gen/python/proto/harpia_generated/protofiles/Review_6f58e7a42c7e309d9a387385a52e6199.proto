@@ -1,0 +1,17 @@
+syntax = "proto3";
+option java_multiple_files = true;
+option java_package = "com.harpia.generated";
+
+import "harpia_generated/protofiles/ReviewOutcome_6f58e7a42c7e309d9a387385a52e6199.proto";
+message Review {
+int32 HARPIA_ID = 1;
+string proposal = 2;
+ReviewOutcome outcome = 3;
+string by = 4;
+string time = 5;
+optional string note = 6;
+optional string text = 7;
+string HARPIA_STATUS = 8;
+string HARPIA_ERROR = 9;
+string HARPIA_ORIGINATOR = 10;
+}

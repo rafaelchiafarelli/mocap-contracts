@@ -15,17 +15,17 @@ When some message is RBAC-gated the server also issues bearer session tokens
 :func:`harpia_runtime.rbac_gates.register_session_routes`).
 """
 from harpia_generated.capability import (
-    capabilities_cb110dd8cf55c19c22ff64a9cdf4d22e_http,
+    capabilities_6f58e7a42c7e309d9a387385a52e6199_http,
 )
 from harpia_generated.rest import (
-    Proposal_cb110dd8cf55c19c22ff64a9cdf4d22e_rest,
-    Request_cb110dd8cf55c19c22ff64a9cdf4d22e_rest,
-    Review_cb110dd8cf55c19c22ff64a9cdf4d22e_rest,
+    Proposal_6f58e7a42c7e309d9a387385a52e6199_rest,
+    Request_6f58e7a42c7e309d9a387385a52e6199_rest,
+    Review_6f58e7a42c7e309d9a387385a52e6199_rest,
 )
 from harpia_generated.soap import (
-    Proposal_cb110dd8cf55c19c22ff64a9cdf4d22e_soap,
-    Request_cb110dd8cf55c19c22ff64a9cdf4d22e_soap,
-    Review_cb110dd8cf55c19c22ff64a9cdf4d22e_soap,
+    Proposal_6f58e7a42c7e309d9a387385a52e6199_soap,
+    Request_6f58e7a42c7e309d9a387385a52e6199_soap,
+    Review_6f58e7a42c7e309d9a387385a52e6199_soap,
 )
 from harpia_runtime.db.pool import ConnectionPool
 from harpia_runtime.http.router import Router, Server
@@ -49,14 +49,14 @@ class HttpServer:
         if rest_base == soap_base:
             raise ValueError("rest_base and soap_base must differ")
         self.router = Router()
-        Proposal_cb110dd8cf55c19c22ff64a9cdf4d22e_rest.register(self.router, pool, rest_base)
-        Proposal_cb110dd8cf55c19c22ff64a9cdf4d22e_soap.register(self.router, pool, soap_base)
-        Review_cb110dd8cf55c19c22ff64a9cdf4d22e_rest.register(self.router, pool, rest_base)
-        Review_cb110dd8cf55c19c22ff64a9cdf4d22e_soap.register(self.router, pool, soap_base)
-        Request_cb110dd8cf55c19c22ff64a9cdf4d22e_rest.register(self.router, pool, rest_base)
-        Request_cb110dd8cf55c19c22ff64a9cdf4d22e_soap.register(self.router, pool, soap_base)
+        Proposal_6f58e7a42c7e309d9a387385a52e6199_rest.register(self.router, pool, rest_base)
+        Proposal_6f58e7a42c7e309d9a387385a52e6199_soap.register(self.router, pool, soap_base)
+        Review_6f58e7a42c7e309d9a387385a52e6199_rest.register(self.router, pool, rest_base)
+        Review_6f58e7a42c7e309d9a387385a52e6199_soap.register(self.router, pool, soap_base)
+        Request_6f58e7a42c7e309d9a387385a52e6199_rest.register(self.router, pool, rest_base)
+        Request_6f58e7a42c7e309d9a387385a52e6199_soap.register(self.router, pool, soap_base)
         # capability handshake (ungated, like heartBeat)
-        capabilities_cb110dd8cf55c19c22ff64a9cdf4d22e_http.register_capabilities(self.router, rest_base)
+        capabilities_6f58e7a42c7e309d9a387385a52e6199_http.register_capabilities(self.router, rest_base)
         tls = http_server_context(HARDENING_REQUIRED, mtls)
         self._server = Server(self.router, host, port, tls)
 

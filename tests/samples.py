@@ -461,6 +461,9 @@ SAMPLES = {
     "Annotation": lambda: mc.from_json(mc.Annotation, _annotation_fixture("annotation-w-3.json")),
     "AnnotationAnchor": lambda: mc.from_json(
         mc.Annotation, _annotation_fixture("annotation-w-1.json")).anchor,
+    "BodyParameter": lambda: mc.BodyParameter(name="height", value=0.5),
+    "BodyAsset": lambda: mc.BodyAsset(kind="teeth", path="teeth/teeth_base/teeth_base.mhclo"),
+    "CharacterBody": lambda: mc.CharacterBody(id="c1", name="Neutral", sex="male", parameters=[mc.BodyParameter(name="height", value=0.5)], assets=[mc.BodyAsset(kind="teeth", path="teeth/teeth_base/teeth_base.mhclo")]),
     "ShotCounters": lambda: mc.ShotCounters(next={"1.A": 5}),
     "AnnotationCatalog": lambda: mc.annotation.catalog(),
     "CatalogKind": lambda: mc.annotation.catalog().kinds[-1],

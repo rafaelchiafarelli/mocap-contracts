@@ -10,7 +10,7 @@
 //
 // Every request must carry the Stage 5 access credential in the SOAP
 // Header, or it is rejected with HTTP 401 and a SOAP Fault body:
-//   <soap:Header><credentials><user>Request</user><pswd>cb110dd8cf55c19c22ff64a9cdf4d22e</pswd></credentials></soap:Header>
+//   <soap:Header><credentials><user>Request</user><pswd>6f58e7a42c7e309d9a387385a52e6199</pswd></credentials></soap:Header>
 package com.harpia.generated.soap;
 
 import com.harpia.generated.Request;
@@ -48,7 +48,7 @@ public final class Request_soap {
                 HttpRestHelpers.sendStatus(exchange, 400);
                 return;
             }
-            if (!SoapHelpers.authorized(doc, "Request", "cb110dd8cf55c19c22ff64a9cdf4d22e")) {
+            if (!SoapHelpers.authorized(doc, "Request", "6f58e7a42c7e309d9a387385a52e6199")) {
                 reply(exchange, 401, SoapHelpers.envelope(
                     "<soap:Fault><faultcode>Client.Authentication</faultcode>"
                     + "<faultstring>unauthorized</faultstring></soap:Fault>"));

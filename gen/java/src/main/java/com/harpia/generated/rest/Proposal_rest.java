@@ -8,7 +8,7 @@
 //   DELETE <base>/Proposal/<id>   delete
 //
 // Content negotiation and the Stage 5 access-credential gate
-// (X-User: Proposal / X-Pswd: cb110dd8cf55c19c22ff64a9cdf4d22e) are handled by the shared
+// (X-User: Proposal / X-Pswd: 6f58e7a42c7e309d9a387385a52e6199) are handled by the shared
 // com.harpia.runtime.rest.HttpRestHelpers -- see its own header comment.
 package com.harpia.generated.rest;
 
@@ -37,7 +37,7 @@ public final class Proposal_rest {
 
     private static void handle(HttpExchange exchange, Proposal_dao dao, String collection) {
         try {
-            if (!HttpRestHelpers.authorized(exchange, "Proposal", "cb110dd8cf55c19c22ff64a9cdf4d22e")) {
+            if (!HttpRestHelpers.authorized(exchange, "Proposal", "6f58e7a42c7e309d9a387385a52e6199")) {
                 HttpRestHelpers.sendStatus(exchange, 401);
                 return;
             }

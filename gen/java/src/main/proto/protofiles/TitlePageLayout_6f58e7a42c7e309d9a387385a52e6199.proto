@@ -1,0 +1,12 @@
+syntax = "proto3";
+option java_multiple_files = true;
+option java_package = "com.harpia.generated";
+
+import "protofiles/TitleString_6f58e7a42c7e309d9a387385a52e6199.proto";
+message TitlePageLayout {
+int32 HARPIA_ID = 1;
+repeated TitleString strings = 2;
+string HARPIA_STATUS = 3;
+string HARPIA_ERROR = 4;
+string HARPIA_ORIGINATOR = 5;
+}

@@ -15,6 +15,7 @@
 - `Include/common.harpia` — `Flag` (Harpia has no bool).
 - `Include/camera_control.harpia` — camera controls (owner: mocap-capture).
 - `Include/session.harpia` — session, actors, characters, cameras, board (mocap-capture P1).
+- `Include/human_model.harpia` — `CharacterBody`, `BodyParameter`, `BodyAsset`: one individual of the human model (owner: mocap-studio `human-model/`).
 - `Include/capture.harpia` — take, sync, report, hand-off events (mocap-capture P2).
 - `Include/extract.harpia` — extraction index and quality (mocap-extract P3).
 - `Include/adapt.harpia` — `MocapTake` (mocap-adapt P4).

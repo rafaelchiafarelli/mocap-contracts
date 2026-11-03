@@ -14,12 +14,12 @@ from concurrent.futures import ThreadPoolExecutor
 import grpc
 
 from harpia_generated.capability import (
-    capabilities_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc,
+    capabilities_6f58e7a42c7e309d9a387385a52e6199_grpc,
 )
 from harpia_generated.grpc import (
-    Proposal_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc,
-    Request_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc,
-    Review_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc,
+    Proposal_6f58e7a42c7e309d9a387385a52e6199_grpc,
+    Request_6f58e7a42c7e309d9a387385a52e6199_grpc,
+    Review_6f58e7a42c7e309d9a387385a52e6199_grpc,
 )
 from harpia_runtime.db.pool import ConnectionPool
 from harpia_runtime.tls import MtlsFiles, grpc_server_credentials
@@ -38,11 +38,11 @@ class GrpcServer:
     def __init__(self, pool: ConnectionPool, address: str = "127.0.0.1:0",
                  max_workers: int = 10, mtls: MtlsFiles | None = None) -> None:
         self.server = grpc.server(ThreadPoolExecutor(max_workers=max_workers))
-        Proposal_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc.add_to_server(Proposal_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc.Proposal_Service(pool), self.server)
-        Review_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc.add_to_server(Review_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc.Review_Service(pool), self.server)
-        Request_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc.add_to_server(Request_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc.Request_Service(pool), self.server)
+        Proposal_6f58e7a42c7e309d9a387385a52e6199_grpc.add_to_server(Proposal_6f58e7a42c7e309d9a387385a52e6199_grpc.Proposal_Service(pool), self.server)
+        Review_6f58e7a42c7e309d9a387385a52e6199_grpc.add_to_server(Review_6f58e7a42c7e309d9a387385a52e6199_grpc.Review_Service(pool), self.server)
+        Request_6f58e7a42c7e309d9a387385a52e6199_grpc.add_to_server(Request_6f58e7a42c7e309d9a387385a52e6199_grpc.Request_Service(pool), self.server)
         # capability handshake (ungated, like heartBeat)
-        capabilities_cb110dd8cf55c19c22ff64a9cdf4d22e_grpc.add_to_server(self.server)
+        capabilities_6f58e7a42c7e309d9a387385a52e6199_grpc.add_to_server(self.server)
         creds = grpc_server_credentials(HARDENING_REQUIRED, mtls)
         if creds is None:
             self._port = self.server.add_insecure_port(address)
