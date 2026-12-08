@@ -1,0 +1,19 @@
+syntax = "proto3";
+option java_multiple_files = true;
+option java_package = "com.harpia.generated";
+
+import "harpia_generated/protofiles/ScriptElement_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "harpia_generated/protofiles/TextStyle_6f58e7a42c7e309d9a387385a52e6199.proto";
+message ElementStyle {
+int32 HARPIA_ID = 1;
+ScriptElement element = 2;
+int32 before_spacing_tenths = 3;
+int32 intra_spacing_tenths = 4;
+int32 indent_chars = 5;
+int32 width_chars = 6;
+TextStyle screen = 7;
+TextStyle export = 8;
+string HARPIA_STATUS = 9;
+string HARPIA_ERROR = 10;
+string HARPIA_ORIGINATOR = 11;
+}

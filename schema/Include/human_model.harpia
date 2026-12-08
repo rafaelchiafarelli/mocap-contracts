@@ -1,0 +1,25 @@
+// One individual of the human model declared per character and the owner is the human-model tools
+// It lives in the film root as characters/<id>.json and repositories hold no real character
+
+// One morphology parameter and its value from 0 to 1
+message BodyParameter {
+    required string name;
+    required float value;
+};
+
+// One asset the character wears as a path relative to the asset library
+message BodyAsset {
+    required string kind;
+    required string path;
+};
+
+// Everything needed to rebuild one individual and sex is male or female
+message CharacterBody {
+    required string id;
+    required string name;
+    required string sex;
+    repeteable BodyParameter parameters;
+    repeteable BodyParameter ancestry;
+    repeteable BodyParameter targets;
+    repeteable BodyAsset assets;
+};

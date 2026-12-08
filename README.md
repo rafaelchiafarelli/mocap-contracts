@@ -19,6 +19,7 @@ It runs nowhere on its own. It's a library installed into every Python repo
 | `common.harpia` | shared | `Flag` (Harpia has no bool) |
 | `camera_control.harpia` | mocap-capture (P1), also the camera app | every camera control: capability, setting, result |
 | `session.harpia` | mocap-capture (P1) | session, actors, characters, casting, camera config, calibration board |
+| `human_model.harpia` | mocap-studio `human-model/` | `CharacterBody`, one individual: sex, morphology parameters, ancestry, targets, assets |
 | `capture.harpia` | mocap-capture (P2) | take, sync markers, take report, hand-off events |
 | `extract.harpia` | mocap-extract (P3) | extraction index, per-camera quality |
 | `adapt.harpia` | mocap-adapt (P4) | `MocapTake`, the animation data Blender reads |

@@ -1,0 +1,19 @@
+syntax = "proto3";
+option java_multiple_files = true;
+option java_package = "com.harpia.generated";
+
+import "protofiles/BodyParameter_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "protofiles/BodyAsset_6f58e7a42c7e309d9a387385a52e6199.proto";
+message CharacterBody {
+int32 HARPIA_ID = 1;
+string id = 2;
+string name = 3;
+string sex = 4;
+repeated BodyParameter parameters = 5;
+repeated BodyParameter ancestry = 6;
+repeated BodyParameter targets = 7;
+repeated BodyAsset assets = 8;
+string HARPIA_STATUS = 9;
+string HARPIA_ERROR = 10;
+string HARPIA_ORIGINATOR = 11;
+}

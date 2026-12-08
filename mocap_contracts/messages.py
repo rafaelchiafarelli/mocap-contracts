@@ -4,119 +4,122 @@ Written by tools/harpia_gen.py (`make gen`); do not edit. Harpia's
 module names carry a hash of the root .harpia file and change with it;
 import from here (or from mocap_contracts) instead."""
 
-from harpia_generated.protofiles.Actor_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Actor
-from harpia_generated.protofiles.AnnotationAnchor_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import AnnotationAnchor
-from harpia_generated.protofiles.AnnotationCatalog_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import AnnotationCatalog
-from harpia_generated.protofiles.AnnotationKind_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import AnnotationKind
-from harpia_generated.protofiles.Annotation_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Annotation
-from harpia_generated.protofiles.Argument_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Argument
-from harpia_generated.protofiles.AutoCompletionList_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import AutoCompletionList
-from harpia_generated.protofiles.BibleCatalog_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import BibleCatalog
-from harpia_generated.protofiles.BibleItem_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import BibleItem
-from harpia_generated.protofiles.BibleLink_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import BibleLink
-from harpia_generated.protofiles.BibleMap_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import BibleMap
-from harpia_generated.protofiles.BibleValue_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import BibleValue
-from harpia_generated.protofiles.BodyLength_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import BodyLength
-from harpia_generated.protofiles.BoneStability_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import BoneStability
-from harpia_generated.protofiles.CalibrationBoard_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CalibrationBoard
-from harpia_generated.protofiles.CameraAblation_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraAblation
-from harpia_generated.protofiles.CameraAlignment_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraAlignment
-from harpia_generated.protofiles.CameraConfig_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraConfig
-from harpia_generated.protofiles.CameraControls_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraControls
-from harpia_generated.protofiles.CameraFacing_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraFacing
-from harpia_generated.protofiles.CameraFileReady_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraFileReady
-from harpia_generated.protofiles.CameraInfo_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraInfo
-from harpia_generated.protofiles.CameraQuality_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraQuality
-from harpia_generated.protofiles.CameraSource_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraSource
-from harpia_generated.protofiles.CameraStats_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraStats
-from harpia_generated.protofiles.CameraTakeReport_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CameraTakeReport
-from harpia_generated.protofiles.Casting_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Casting
-from harpia_generated.protofiles.CatalogField_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CatalogField
-from harpia_generated.protofiles.CatalogGroup_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CatalogGroup
-from harpia_generated.protofiles.CatalogKind_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CatalogKind
-from harpia_generated.protofiles.CatalogMap_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import CatalogMap
-from harpia_generated.protofiles.ChangeOp_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ChangeOp
-from harpia_generated.protofiles.ChangeSet_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ChangeSet
-from harpia_generated.protofiles.Change_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Change
-from harpia_generated.protofiles.Character_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Character
-from harpia_generated.protofiles.ControlBackend_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlBackend
-from harpia_generated.protofiles.ControlCapability_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlCapability
-from harpia_generated.protofiles.ControlMenuOption_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlMenuOption
-from harpia_generated.protofiles.ControlReply_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlReply
-from harpia_generated.protofiles.ControlRequest_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlRequest
-from harpia_generated.protofiles.ControlResult_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlResult
-from harpia_generated.protofiles.ControlSetting_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlSetting
-from harpia_generated.protofiles.ControlStatus_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlStatus
-from harpia_generated.protofiles.ControlValueType_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlValueType
-from harpia_generated.protofiles.ControlValue_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ControlValue
-from harpia_generated.protofiles.Crop_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Crop
-from harpia_generated.protofiles.DeviceInfo_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import DeviceInfo
-from harpia_generated.protofiles.ElementStyle_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ElementStyle
-from harpia_generated.protofiles.ExtractIndex_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ExtractIndex
-from harpia_generated.protofiles.FieldType_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import FieldType
-from harpia_generated.protofiles.FileKind_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import FileKind
-from harpia_generated.protofiles.FilmOrigin_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import FilmOrigin
-from harpia_generated.protofiles.FilmPart_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import FilmPart
-from harpia_generated.protofiles.Film_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Film
-from harpia_generated.protofiles.Flag_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Flag
-from harpia_generated.protofiles.FpsRange_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import FpsRange
-from harpia_generated.protofiles.FrameGap_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import FrameGap
-from harpia_generated.protofiles.FrameSize_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import FrameSize
-from harpia_generated.protofiles.FrontMatter_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import FrontMatter
-from harpia_generated.protofiles.HeaderLine_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import HeaderLine
-from harpia_generated.protofiles.HeaderSettings_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import HeaderSettings
-from harpia_generated.protofiles.IdCounters_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import IdCounters
-from harpia_generated.protofiles.IdSpace_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import IdSpace
-from harpia_generated.protofiles.LengthUnit_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import LengthUnit
-from harpia_generated.protofiles.LocationGroup_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import LocationGroup
-from harpia_generated.protofiles.MocapFrame_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import MocapFrame
-from harpia_generated.protofiles.MocapTakeHeader_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import MocapTakeHeader
-from harpia_generated.protofiles.MocapTake_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import MocapTake
-from harpia_generated.protofiles.NotProps_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import NotProps
-from harpia_generated.protofiles.Overview_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Overview
-from harpia_generated.protofiles.PageSettings_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import PageSettings
-from harpia_generated.protofiles.PdfFont_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import PdfFont
-from harpia_generated.protofiles.PdfSettings_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import PdfSettings
-from harpia_generated.protofiles.Pitch_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Pitch
-from harpia_generated.protofiles.PointSet_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import PointSet
-from harpia_generated.protofiles.PreprocessSpec_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import PreprocessSpec
-from harpia_generated.protofiles.Proposal_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Proposal
-from harpia_generated.protofiles.QualityReport_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import QualityReport
-from harpia_generated.protofiles.RecordKind_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import RecordKind
-from harpia_generated.protofiles.RequestStatus_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import RequestStatus
-from harpia_generated.protofiles.Request_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Request
-from harpia_generated.protofiles.ReviewOutcome_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ReviewOutcome
-from harpia_generated.protofiles.Review_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Review
-from harpia_generated.protofiles.SceneChangeType_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SceneChangeType
-from harpia_generated.protofiles.SceneChange_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SceneChange
-from harpia_generated.protofiles.SceneCharacter_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SceneCharacter
-from harpia_generated.protofiles.SceneEntry_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SceneEntry
-from harpia_generated.protofiles.SceneIndex_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SceneIndex
-from harpia_generated.protofiles.SceneProp_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SceneProp
-from harpia_generated.protofiles.ScriptElement_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ScriptElement
-from harpia_generated.protofiles.ScriptSettings_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ScriptSettings
-from harpia_generated.protofiles.ScriptStrings_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ScriptStrings
-from harpia_generated.protofiles.Session_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Session
-from harpia_generated.protofiles.ShotCounters_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ShotCounters
-from harpia_generated.protofiles.StreamSettings_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import StreamSettings
-from harpia_generated.protofiles.SyncEvent_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SyncEvent
-from harpia_generated.protofiles.SyncKind_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SyncKind
-from harpia_generated.protofiles.SyncSource_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SyncSource
-from harpia_generated.protofiles.SyncedVideo_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import SyncedVideo
-from harpia_generated.protofiles.TakeCamera_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TakeCamera
-from harpia_generated.protofiles.TakeClosed_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TakeClosed
-from harpia_generated.protofiles.TakeReport_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TakeReport
-from harpia_generated.protofiles.TakeType_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TakeType
-from harpia_generated.protofiles.Take_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import Take
-from harpia_generated.protofiles.TextAlign_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TextAlign
-from harpia_generated.protofiles.TextStyle_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TextStyle
-from harpia_generated.protofiles.TitleFont_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TitleFont
-from harpia_generated.protofiles.TitlePageLayout_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TitlePageLayout
-from harpia_generated.protofiles.TitlePage_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TitlePage
-from harpia_generated.protofiles.TitlePages_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TitlePages
-from harpia_generated.protofiles.TitleString_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import TitleString
-from harpia_generated.protofiles.UpAxis_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import UpAxis
-from harpia_generated.protofiles.ValueState_cb110dd8cf55c19c22ff64a9cdf4d22e_pb2 import ValueState
+from harpia_generated.protofiles.Actor_6f58e7a42c7e309d9a387385a52e6199_pb2 import Actor
+from harpia_generated.protofiles.AnnotationAnchor_6f58e7a42c7e309d9a387385a52e6199_pb2 import AnnotationAnchor
+from harpia_generated.protofiles.AnnotationCatalog_6f58e7a42c7e309d9a387385a52e6199_pb2 import AnnotationCatalog
+from harpia_generated.protofiles.AnnotationKind_6f58e7a42c7e309d9a387385a52e6199_pb2 import AnnotationKind
+from harpia_generated.protofiles.Annotation_6f58e7a42c7e309d9a387385a52e6199_pb2 import Annotation
+from harpia_generated.protofiles.Argument_6f58e7a42c7e309d9a387385a52e6199_pb2 import Argument
+from harpia_generated.protofiles.AutoCompletionList_6f58e7a42c7e309d9a387385a52e6199_pb2 import AutoCompletionList
+from harpia_generated.protofiles.BibleCatalog_6f58e7a42c7e309d9a387385a52e6199_pb2 import BibleCatalog
+from harpia_generated.protofiles.BibleItem_6f58e7a42c7e309d9a387385a52e6199_pb2 import BibleItem
+from harpia_generated.protofiles.BibleLink_6f58e7a42c7e309d9a387385a52e6199_pb2 import BibleLink
+from harpia_generated.protofiles.BibleMap_6f58e7a42c7e309d9a387385a52e6199_pb2 import BibleMap
+from harpia_generated.protofiles.BibleValue_6f58e7a42c7e309d9a387385a52e6199_pb2 import BibleValue
+from harpia_generated.protofiles.BodyAsset_6f58e7a42c7e309d9a387385a52e6199_pb2 import BodyAsset
+from harpia_generated.protofiles.BodyLength_6f58e7a42c7e309d9a387385a52e6199_pb2 import BodyLength
+from harpia_generated.protofiles.BodyParameter_6f58e7a42c7e309d9a387385a52e6199_pb2 import BodyParameter
+from harpia_generated.protofiles.BoneStability_6f58e7a42c7e309d9a387385a52e6199_pb2 import BoneStability
+from harpia_generated.protofiles.CalibrationBoard_6f58e7a42c7e309d9a387385a52e6199_pb2 import CalibrationBoard
+from harpia_generated.protofiles.CameraAblation_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraAblation
+from harpia_generated.protofiles.CameraAlignment_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraAlignment
+from harpia_generated.protofiles.CameraConfig_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraConfig
+from harpia_generated.protofiles.CameraControls_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraControls
+from harpia_generated.protofiles.CameraFacing_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraFacing
+from harpia_generated.protofiles.CameraFileReady_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraFileReady
+from harpia_generated.protofiles.CameraInfo_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraInfo
+from harpia_generated.protofiles.CameraQuality_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraQuality
+from harpia_generated.protofiles.CameraSource_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraSource
+from harpia_generated.protofiles.CameraStats_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraStats
+from harpia_generated.protofiles.CameraTakeReport_6f58e7a42c7e309d9a387385a52e6199_pb2 import CameraTakeReport
+from harpia_generated.protofiles.Casting_6f58e7a42c7e309d9a387385a52e6199_pb2 import Casting
+from harpia_generated.protofiles.CatalogField_6f58e7a42c7e309d9a387385a52e6199_pb2 import CatalogField
+from harpia_generated.protofiles.CatalogGroup_6f58e7a42c7e309d9a387385a52e6199_pb2 import CatalogGroup
+from harpia_generated.protofiles.CatalogKind_6f58e7a42c7e309d9a387385a52e6199_pb2 import CatalogKind
+from harpia_generated.protofiles.CatalogMap_6f58e7a42c7e309d9a387385a52e6199_pb2 import CatalogMap
+from harpia_generated.protofiles.ChangeOp_6f58e7a42c7e309d9a387385a52e6199_pb2 import ChangeOp
+from harpia_generated.protofiles.ChangeSet_6f58e7a42c7e309d9a387385a52e6199_pb2 import ChangeSet
+from harpia_generated.protofiles.Change_6f58e7a42c7e309d9a387385a52e6199_pb2 import Change
+from harpia_generated.protofiles.CharacterBody_6f58e7a42c7e309d9a387385a52e6199_pb2 import CharacterBody
+from harpia_generated.protofiles.Character_6f58e7a42c7e309d9a387385a52e6199_pb2 import Character
+from harpia_generated.protofiles.ControlBackend_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlBackend
+from harpia_generated.protofiles.ControlCapability_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlCapability
+from harpia_generated.protofiles.ControlMenuOption_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlMenuOption
+from harpia_generated.protofiles.ControlReply_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlReply
+from harpia_generated.protofiles.ControlRequest_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlRequest
+from harpia_generated.protofiles.ControlResult_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlResult
+from harpia_generated.protofiles.ControlSetting_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlSetting
+from harpia_generated.protofiles.ControlStatus_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlStatus
+from harpia_generated.protofiles.ControlValueType_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlValueType
+from harpia_generated.protofiles.ControlValue_6f58e7a42c7e309d9a387385a52e6199_pb2 import ControlValue
+from harpia_generated.protofiles.Crop_6f58e7a42c7e309d9a387385a52e6199_pb2 import Crop
+from harpia_generated.protofiles.DeviceInfo_6f58e7a42c7e309d9a387385a52e6199_pb2 import DeviceInfo
+from harpia_generated.protofiles.ElementStyle_6f58e7a42c7e309d9a387385a52e6199_pb2 import ElementStyle
+from harpia_generated.protofiles.ExtractIndex_6f58e7a42c7e309d9a387385a52e6199_pb2 import ExtractIndex
+from harpia_generated.protofiles.FieldType_6f58e7a42c7e309d9a387385a52e6199_pb2 import FieldType
+from harpia_generated.protofiles.FileKind_6f58e7a42c7e309d9a387385a52e6199_pb2 import FileKind
+from harpia_generated.protofiles.FilmOrigin_6f58e7a42c7e309d9a387385a52e6199_pb2 import FilmOrigin
+from harpia_generated.protofiles.FilmPart_6f58e7a42c7e309d9a387385a52e6199_pb2 import FilmPart
+from harpia_generated.protofiles.Film_6f58e7a42c7e309d9a387385a52e6199_pb2 import Film
+from harpia_generated.protofiles.Flag_6f58e7a42c7e309d9a387385a52e6199_pb2 import Flag
+from harpia_generated.protofiles.FpsRange_6f58e7a42c7e309d9a387385a52e6199_pb2 import FpsRange
+from harpia_generated.protofiles.FrameGap_6f58e7a42c7e309d9a387385a52e6199_pb2 import FrameGap
+from harpia_generated.protofiles.FrameSize_6f58e7a42c7e309d9a387385a52e6199_pb2 import FrameSize
+from harpia_generated.protofiles.FrontMatter_6f58e7a42c7e309d9a387385a52e6199_pb2 import FrontMatter
+from harpia_generated.protofiles.HeaderLine_6f58e7a42c7e309d9a387385a52e6199_pb2 import HeaderLine
+from harpia_generated.protofiles.HeaderSettings_6f58e7a42c7e309d9a387385a52e6199_pb2 import HeaderSettings
+from harpia_generated.protofiles.IdCounters_6f58e7a42c7e309d9a387385a52e6199_pb2 import IdCounters
+from harpia_generated.protofiles.IdSpace_6f58e7a42c7e309d9a387385a52e6199_pb2 import IdSpace
+from harpia_generated.protofiles.LengthUnit_6f58e7a42c7e309d9a387385a52e6199_pb2 import LengthUnit
+from harpia_generated.protofiles.LocationGroup_6f58e7a42c7e309d9a387385a52e6199_pb2 import LocationGroup
+from harpia_generated.protofiles.MocapFrame_6f58e7a42c7e309d9a387385a52e6199_pb2 import MocapFrame
+from harpia_generated.protofiles.MocapTakeHeader_6f58e7a42c7e309d9a387385a52e6199_pb2 import MocapTakeHeader
+from harpia_generated.protofiles.MocapTake_6f58e7a42c7e309d9a387385a52e6199_pb2 import MocapTake
+from harpia_generated.protofiles.NotProps_6f58e7a42c7e309d9a387385a52e6199_pb2 import NotProps
+from harpia_generated.protofiles.Overview_6f58e7a42c7e309d9a387385a52e6199_pb2 import Overview
+from harpia_generated.protofiles.PageSettings_6f58e7a42c7e309d9a387385a52e6199_pb2 import PageSettings
+from harpia_generated.protofiles.PdfFont_6f58e7a42c7e309d9a387385a52e6199_pb2 import PdfFont
+from harpia_generated.protofiles.PdfSettings_6f58e7a42c7e309d9a387385a52e6199_pb2 import PdfSettings
+from harpia_generated.protofiles.Pitch_6f58e7a42c7e309d9a387385a52e6199_pb2 import Pitch
+from harpia_generated.protofiles.PointSet_6f58e7a42c7e309d9a387385a52e6199_pb2 import PointSet
+from harpia_generated.protofiles.PreprocessSpec_6f58e7a42c7e309d9a387385a52e6199_pb2 import PreprocessSpec
+from harpia_generated.protofiles.Proposal_6f58e7a42c7e309d9a387385a52e6199_pb2 import Proposal
+from harpia_generated.protofiles.QualityReport_6f58e7a42c7e309d9a387385a52e6199_pb2 import QualityReport
+from harpia_generated.protofiles.RecordKind_6f58e7a42c7e309d9a387385a52e6199_pb2 import RecordKind
+from harpia_generated.protofiles.RequestStatus_6f58e7a42c7e309d9a387385a52e6199_pb2 import RequestStatus
+from harpia_generated.protofiles.Request_6f58e7a42c7e309d9a387385a52e6199_pb2 import Request
+from harpia_generated.protofiles.ReviewOutcome_6f58e7a42c7e309d9a387385a52e6199_pb2 import ReviewOutcome
+from harpia_generated.protofiles.Review_6f58e7a42c7e309d9a387385a52e6199_pb2 import Review
+from harpia_generated.protofiles.SceneChangeType_6f58e7a42c7e309d9a387385a52e6199_pb2 import SceneChangeType
+from harpia_generated.protofiles.SceneChange_6f58e7a42c7e309d9a387385a52e6199_pb2 import SceneChange
+from harpia_generated.protofiles.SceneCharacter_6f58e7a42c7e309d9a387385a52e6199_pb2 import SceneCharacter
+from harpia_generated.protofiles.SceneEntry_6f58e7a42c7e309d9a387385a52e6199_pb2 import SceneEntry
+from harpia_generated.protofiles.SceneIndex_6f58e7a42c7e309d9a387385a52e6199_pb2 import SceneIndex
+from harpia_generated.protofiles.SceneProp_6f58e7a42c7e309d9a387385a52e6199_pb2 import SceneProp
+from harpia_generated.protofiles.ScriptElement_6f58e7a42c7e309d9a387385a52e6199_pb2 import ScriptElement
+from harpia_generated.protofiles.ScriptSettings_6f58e7a42c7e309d9a387385a52e6199_pb2 import ScriptSettings
+from harpia_generated.protofiles.ScriptStrings_6f58e7a42c7e309d9a387385a52e6199_pb2 import ScriptStrings
+from harpia_generated.protofiles.Session_6f58e7a42c7e309d9a387385a52e6199_pb2 import Session
+from harpia_generated.protofiles.ShotCounters_6f58e7a42c7e309d9a387385a52e6199_pb2 import ShotCounters
+from harpia_generated.protofiles.StreamSettings_6f58e7a42c7e309d9a387385a52e6199_pb2 import StreamSettings
+from harpia_generated.protofiles.SyncEvent_6f58e7a42c7e309d9a387385a52e6199_pb2 import SyncEvent
+from harpia_generated.protofiles.SyncKind_6f58e7a42c7e309d9a387385a52e6199_pb2 import SyncKind
+from harpia_generated.protofiles.SyncSource_6f58e7a42c7e309d9a387385a52e6199_pb2 import SyncSource
+from harpia_generated.protofiles.SyncedVideo_6f58e7a42c7e309d9a387385a52e6199_pb2 import SyncedVideo
+from harpia_generated.protofiles.TakeCamera_6f58e7a42c7e309d9a387385a52e6199_pb2 import TakeCamera
+from harpia_generated.protofiles.TakeClosed_6f58e7a42c7e309d9a387385a52e6199_pb2 import TakeClosed
+from harpia_generated.protofiles.TakeReport_6f58e7a42c7e309d9a387385a52e6199_pb2 import TakeReport
+from harpia_generated.protofiles.TakeType_6f58e7a42c7e309d9a387385a52e6199_pb2 import TakeType
+from harpia_generated.protofiles.Take_6f58e7a42c7e309d9a387385a52e6199_pb2 import Take
+from harpia_generated.protofiles.TextAlign_6f58e7a42c7e309d9a387385a52e6199_pb2 import TextAlign
+from harpia_generated.protofiles.TextStyle_6f58e7a42c7e309d9a387385a52e6199_pb2 import TextStyle
+from harpia_generated.protofiles.TitleFont_6f58e7a42c7e309d9a387385a52e6199_pb2 import TitleFont
+from harpia_generated.protofiles.TitlePageLayout_6f58e7a42c7e309d9a387385a52e6199_pb2 import TitlePageLayout
+from harpia_generated.protofiles.TitlePage_6f58e7a42c7e309d9a387385a52e6199_pb2 import TitlePage
+from harpia_generated.protofiles.TitlePages_6f58e7a42c7e309d9a387385a52e6199_pb2 import TitlePages
+from harpia_generated.protofiles.TitleString_6f58e7a42c7e309d9a387385a52e6199_pb2 import TitleString
+from harpia_generated.protofiles.UpAxis_6f58e7a42c7e309d9a387385a52e6199_pb2 import UpAxis
+from harpia_generated.protofiles.ValueState_6f58e7a42c7e309d9a387385a52e6199_pb2 import ValueState
 
 # Field names as declared in schema/ (Harpia's bookkeeping fields excluded).
 DECLARED_FIELDS: dict[str, tuple[str, ...]] = {
@@ -130,7 +133,9 @@ DECLARED_FIELDS: dict[str, tuple[str, ...]] = {
     'BibleItem': ('id', 'name', 'aliases', 'parent', 'values', 'links'),
     'BibleLink': ('scene', 'item'),
     'BibleValue': ('field', 'scene', 'text', 'number', 'unit', 'note', 'state', 'source', 'department', 'by', 'revisit'),
+    'BodyAsset': ('kind', 'path'),
     'BodyLength': ('segment', 'length_m'),
+    'BodyParameter': ('name', 'value'),
     'BoneStability': ('bone', 'mean_length_m', 'rsd'),
     'CalibrationBoard': ('squares_x', 'squares_y', 'square_length_mm', 'marker_length_mm', 'aruco_dictionary', 'measured_square_length_mm'),
     'CameraAblation': ('removed_role', 'mean_shift_m', 'mean_rsd_change'),
@@ -150,6 +155,7 @@ DECLARED_FIELDS: dict[str, tuple[str, ...]] = {
     'Change': ('time', 'by', 'path', 'record', 'op', 'before', 'after'),
     'ChangeSet': ('time', 'from_hash', 'to_hash', 'changes'),
     'Character': ('id', 'name'),
+    'CharacterBody': ('id', 'name', 'sex', 'parameters', 'ancestry', 'targets', 'assets'),
     'ControlCapability': ('backend', 'key', 'value_type', 'min_value', 'max_value', 'step', 'options', 'default_value', 'current_value', 'read_only', 'unit'),
     'ControlMenuOption': ('value', 'name'),
     'ControlReply': ('request_id', 'serial', 'stream_applied', 'results', 'device_info', 'problems'),
@@ -223,7 +229,9 @@ REQUIRED_FIELDS: dict[str, tuple[str, ...]] = {
     'BibleItem': ('id', 'name'),
     'BibleLink': ('scene',),
     'BibleValue': ('field', 'state', 'source', 'department', 'by'),
+    'BodyAsset': ('kind', 'path'),
     'BodyLength': ('segment', 'length_m'),
+    'BodyParameter': ('name', 'value'),
     'BoneStability': ('bone', 'mean_length_m', 'rsd'),
     'CalibrationBoard': ('squares_x', 'squares_y', 'square_length_mm', 'marker_length_mm', 'aruco_dictionary', 'measured_square_length_mm'),
     'CameraAblation': ('removed_role', 'mean_shift_m', 'mean_rsd_change'),
@@ -243,6 +251,7 @@ REQUIRED_FIELDS: dict[str, tuple[str, ...]] = {
     'Change': ('time', 'by', 'path', 'op'),
     'ChangeSet': ('time', 'to_hash'),
     'Character': ('id', 'name'),
+    'CharacterBody': ('id', 'name', 'sex'),
     'ControlCapability': ('backend', 'key', 'value_type', 'read_only', 'unit'),
     'ControlMenuOption': ('value', 'name'),
     'ControlReply': ('request_id', 'serial'),
@@ -317,7 +326,9 @@ __all__ = [
     "BibleLink",
     "BibleMap",
     "BibleValue",
+    "BodyAsset",
     "BodyLength",
+    "BodyParameter",
     "BoneStability",
     "CalibrationBoard",
     "CameraAblation",
@@ -340,6 +351,7 @@ __all__ = [
     "ChangeOp",
     "ChangeSet",
     "Character",
+    "CharacterBody",
     "ControlBackend",
     "ControlCapability",
     "ControlMenuOption",

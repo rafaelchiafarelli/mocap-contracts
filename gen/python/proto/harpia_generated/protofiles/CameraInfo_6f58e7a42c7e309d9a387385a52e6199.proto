@@ -1,0 +1,22 @@
+syntax = "proto3";
+option java_multiple_files = true;
+option java_package = "com.harpia.generated";
+
+import "harpia_generated/protofiles/CameraFacing_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "harpia_generated/protofiles/FrameSize_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "harpia_generated/protofiles/FpsRange_6f58e7a42c7e309d9a387385a52e6199.proto";
+import "harpia_generated/protofiles/ControlCapability_6f58e7a42c7e309d9a387385a52e6199.proto";
+message CameraInfo {
+int32 HARPIA_ID = 1;
+string camera_id = 2;
+CameraFacing facing = 3;
+string hardware_level = 4;
+int32 sensor_orientation_deg = 5;
+repeated float focal_lengths_mm = 6;
+repeated FrameSize sizes = 7;
+repeated FpsRange fps_ranges = 8;
+repeated ControlCapability controls = 9;
+string HARPIA_STATUS = 10;
+string HARPIA_ERROR = 11;
+string HARPIA_ORIGINATOR = 12;
+}
